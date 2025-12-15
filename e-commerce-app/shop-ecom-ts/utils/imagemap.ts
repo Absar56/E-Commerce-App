@@ -32,4 +32,5 @@ export const imageMap: Record<string, any> = {
   "oneplus_airpods.jpg": require("../assets/images/oneplus_airpods.jpg"),
   "crompton_aircooler.jpg": require("../assets/images/crompton_aircooler.jpg"),
   "bajaj_ironbox.jpg": require("../assets/images/bajaj_ironbox.jpg"),
+  "heinz_ketchup_sachet.jpg": require("../assets/images/heinz_ketchup_sachet.jpg"), 
 };

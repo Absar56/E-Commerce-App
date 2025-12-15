@@ -28,7 +28,8 @@ const products = [
   { id: 27, name: "Samsung Type-C Cable", description: "Fast charging and data cable for USB-C devices", price: 399, image: "samsung_c_cable.jpg" },
   { id: 28, name: "OnePlus AirPods", description: "Wireless earbuds with immersive sound experience", price: 4999, image: "oneplus_airpods.jpg" },
   { id: 29, name: "Crompton Air Cooler", description: "Powerful air cooler for efficient cooling in summer", price: 7999, image: "crompton_aircooler.jpg" },
-  { id: 30, name: "Bajaj Iron Box", description: "Non-stick soleplate iron box for effortless ironing", price: 1299, image: "bajaj_ironbox.jpg" }
+  { id: 30, name: "Bajaj Iron Box", description: "Non-stick soleplate iron box for effortless ironing", price: 1299, image: "bajaj_ironbox.jpg" },
+  { id: 31, name: "Heinz Tomato Ketchup Sachet", description: "Classic Heinz tomato ketchup in a convenient sachet pack", price: 1, image: "heinz_ketchup_sachet.jpg" }
 ];
 
 export default products;

@@ -55,8 +55,8 @@ export default function Cart() {
 
           <View style={styles.summaryBox}>
             <Text style={{ fontWeight: "700" }}>Deliver to</Text>
-            <Text style={{ color: "#555", marginTop: 6 }}>Home • 9999999999</Text>
-            <Text style={{ color: "#555", marginTop: 4 }}>Your address, city</Text>
+            <Text style={{ color: "#555", marginTop: 6 }}>Home • 63/37</Text>
+            <Text style={{ color: "#555", marginTop: 4 }}>Kallu Kadai Street, Gowripettai, Avadi - 600054, Chennai</Text>
 
             <View style={{ marginTop: 12, borderTopWidth: 1, borderColor: "#eee", paddingTop: 10 }}>
               <View style={styles.rowBetween}>

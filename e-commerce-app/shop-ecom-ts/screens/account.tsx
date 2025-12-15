@@ -23,8 +23,8 @@ export default function Account() {
     const loadProfile = async () => {
       const name = await AsyncStorage.getItem("userName");
       const email = await AsyncStorage.getItem("userEmail");
-      setUserName(name || "Akhib");
-      setUserEmail(email || "akhiba368@gmail.com");
+      setUserName(name || "Absar");
+      setUserEmail(email || "absarabsar9677@gmail.com");
     };
     const unsubscribe = navigation.addListener("focus", loadProfile);
     return unsubscribe;
@@ -108,7 +108,7 @@ export default function Account() {
   );
 }
 
-const styles = StyleSheet.create({
+const styles = StyleSheet.create({ 
   container: { flex: 1, backgroundColor: "#f8f9fa", padding: 20 },
   header: {
     fontSize: 26,
